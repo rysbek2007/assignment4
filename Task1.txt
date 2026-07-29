@@ -1,0 +1,150 @@
+Task 1 – Depth First Search (DFS)
+
+Source Vertex: A
+
+Adjacency Lists:
+A: C B D
+B: A C E G
+C: A B D
+D: C A
+E: G F B
+F: G E
+G: F B
+
+DFS Traversal Order:
+A → C → B → E → G → F → D
+
+Detailed Trace:
+
+Step 1
+Start at vertex A.
+Visited: A
+
+
+Step 2
+Current vertex: A
+
+Adjacent vertices:
+C, B, D
+
+The first unvisited adjacent vertex is C.
+Move to C.
+
+Visited:
+A → C
+
+
+Step 3
+Current vertex: C
+
+Adjacent vertices:
+A, B, D
+
+A has already been visited.
+Move to B.
+
+Visited:
+A → C → B
+
+
+Step 4
+Current vertex: B
+
+Adjacent vertices:
+A, C, E, G
+
+A has already been visited.
+C has already been visited.
+Move to E.
+
+Visited:
+A → C → B → E
+
+
+Step 5
+Current vertex: E
+
+Adjacent vertices:
+G, F, B
+
+The first unvisited adjacent vertex is G.
+Move to G.
+
+Visited:
+A → C → B → E → G
+
+
+Step 6
+Current vertex: G
+
+Adjacent vertices:
+F, B
+
+The first unvisited adjacent vertex is F.
+Move to F.
+
+Visited:
+A → C → B → E → G → F
+
+
+Step 7
+Current vertex: F
+
+Adjacent vertices:
+G, E
+
+All adjacent vertices have already been visited.
+Backtrack to G.
+
+
+Step 8
+Current vertex: G
+
+No unvisited adjacent vertices.
+Backtrack to E.
+
+
+Step 9
+Current vertex: E
+
+No unvisited adjacent vertices.
+Backtrack to B.
+
+
+Step 10
+Current vertex: B
+
+Adjacent vertex G has already been visited.
+Backtrack to C.
+
+
+Step 11
+Current vertex: C
+
+Adjacent vertices:
+A, B, D
+
+A and B have already been visited.
+Move to D.
+
+Visited:
+A → C → B → E → G → F → D
+
+
+Step 12
+Current vertex: D
+
+Adjacent vertices:
+C, A
+
+All adjacent vertices have already been visited.
+Backtrack to C, then to A.
+
+
+Step 13
+
+All vertices reachable from A have been visited.
+
+Final DFS Traversal Order:
+
+A → C → B → E → G → F → D
