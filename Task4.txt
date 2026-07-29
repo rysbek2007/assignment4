@@ -1,0 +1,115 @@
+Task 4 – Shortest Path (Dijkstra Algorithm)
+
+Source Vertex: Edinburgh
+Destination Vertex: Dundee
+
+Road Distances:
+
+Edinburgh – Perth = 100
+Edinburgh – Stirling = 50
+Edinburgh – Glasgow = 70
+Stirling – Perth = 40
+Stirling – Glasgow = 50
+Perth – Dundee = 60
+
+
+Step 1
+
+Start from Edinburgh.
+
+Current shortest distances:
+
+Edinburgh = 0
+Stirling = 50
+Glasgow = 70
+Perth = 100
+Dundee = ∞
+
+Choose the unvisited vertex with the smallest distance:
+Stirling (50)
+
+
+Step 2
+
+Visit Stirling.
+
+Check adjacent vertices:
+
+Perth:
+50 + 40 = 90
+Update Perth from 100 to 90.
+
+Glasgow:
+50 + 50 = 100
+Current distance to Glasgow is 70.
+No update is required.
+
+Current shortest distances:
+
+Edinburgh = 0
+Stirling = 50
+Glasgow = 70
+Perth = 90
+Dundee = ∞
+
+Choose the next vertex:
+Glasgow (70)
+
+
+Step 3
+
+Visit Glasgow.
+
+Glasgow does not provide a shorter path to any unvisited vertex.
+
+Current shortest distances:
+
+Edinburgh = 0
+Stirling = 50
+Glasgow = 70
+Perth = 90
+Dundee = ∞
+
+Choose the next vertex:
+Perth (90)
+
+
+Step 4
+
+Visit Perth.
+
+Check adjacent vertex:
+
+Dundee:
+90 + 60 = 150
+
+Update Dundee to 150.
+
+Current shortest distances:
+
+Edinburgh = 0
+Stirling = 50
+Glasgow = 70
+Perth = 90
+Dundee = 150
+
+Choose the next vertex:
+Dundee (150)
+
+
+
+Step 5
+
+Visit Dundee.
+
+Destination reached.
+
+
+
+Shortest Path:
+
+Edinburgh → Stirling → Perth → Dundee
+
+Total Distance:
+
+50 + 40 + 60 = 150
