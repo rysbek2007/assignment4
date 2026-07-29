@@ -1,0 +1,142 @@
+Task 2 – Breadth First Search (BFS)
+
+Source Vertex: A
+
+Adjacency Lists:
+
+A: C B D
+B: A C E G
+C: A B D
+D: C A
+E: G F B
+F: G E
+G: F B
+
+BFS Traversal Order:
+
+A → C → B → D → E → G → F
+
+Detailed Trace
+
+Step 1
+
+Start at vertex A.
+
+Visited:
+A
+
+Queue:
+[A]
+
+
+Step 2
+
+Remove A from the queue.
+
+Adjacent vertices:
+C, B, D
+
+They are unvisited, so add them to the queue.
+
+Visited:
+A, C, B, D
+
+Queue:
+[C, B, D]
+
+
+Step 3
+
+Remove C from the queue.
+
+Adjacent vertices:
+A, B, D
+
+A is already visited.
+B is already visited.
+D is already visited.
+
+Queue:
+[B, D]
+
+
+Step 4
+
+Remove B from the queue.
+
+Adjacent vertices:
+A, C, E, G
+
+A is already visited.
+C is already visited.
+E is unvisited, add it to the queue.
+G is unvisited, add it to the queue.
+
+Visited:
+A, C, B, D, E, G
+
+Queue:
+[D, E, G]
+
+
+Step 5
+
+Remove D from the queue.
+
+Adjacent vertices:
+C, A
+
+Both vertices have already been visited.
+
+Queue:
+[E, G]
+
+
+Step 6
+
+Remove E from the queue.
+
+Adjacent vertices:
+G, F, B
+
+G is already in the queue.
+F is unvisited, add it to the queue.
+B is already visited.
+
+Visited:
+A, C, B, D, E, G, F
+
+Queue:
+[G, F]
+
+
+Step 7
+
+Remove G from the queue.
+
+Adjacent vertices:
+F, B
+
+F is already in the queue.
+B is already visited.
+
+Queue:
+[F]
+
+
+Step 8
+
+Remove F from the queue.
+
+Adjacent vertices:
+G, E
+
+Both vertices have already been visited.
+
+Queue:
+[]
+
+
+Final BFS Traversal Order:
+
+A → C → B → D → E → G → F
